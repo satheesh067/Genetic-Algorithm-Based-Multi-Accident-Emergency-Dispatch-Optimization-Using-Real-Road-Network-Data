@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# API key — NEVER commit this if config.py contains a real key
+# config.py
+
+# Cached API responses — can be regenerated; exclude from version control
+data/hospitals.json
+data/accident_zones.json
+data/distance_matrix.json
+cache/
+data/*.graphml
+data/*_meta.json
+
+# Generated outputs (large files, regenerable)
+output/*.html
+output/*.png
+output/*.csv
+output/*.pdf
+output/*.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
